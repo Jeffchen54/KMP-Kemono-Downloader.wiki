@@ -1,5 +1,5 @@
-## Command line arguments:
-### DOWNLOAD CONFIG - How files are downloaded
+# Command line arguments:
+## DOWNLOAD CONFIG - How files are downloaded
 
         -f --bulkfile <textfile.txt> : Bulk download from text file containing links
         
@@ -13,7 +13,7 @@
         
         -b --track : Track artists which can updated later, not supported for discord.
 
-### EXCLUSION - Exclusion of specific downloads
+## EXCLUSION - Exclusion of specific downloads
 
         -x --excludefile "txt, zip, ..., png" : Exclude files with listed extensions, NO '.'s
         
@@ -27,7 +27,7 @@
         
         -n --minsize : Minimum file size in bytes
 
-### DOWNLOAD FILE STRUCTURE - How to organize downloads
+## DOWNLOAD FILE STRUCTURE - How to organize downloads
 
         -s --partialunpack : If a artist post is text only, do not create a dedicated directory for it, partially unpacks files
         
@@ -37,11 +37,11 @@
         
         -v --unzip : Enables unzipping of files automatically, requires 7z and setup to be done correctly
 
-### UTILITIES - Things that can be done besides downloading
+## UTILITIES - Things that can be done besides downloading
 
         --UPDATE : Update all tracked artist works
 
-### TROUBLESHOOTING - Solutions to possible issues
+## TROUBLESHOOTING - Solutions to possible issues
 
         -z --httpcode "500, 502,..." : HTTP codes to retry downloads on, default is 429 and 403
         
@@ -53,7 +53,7 @@
         
         --BENCHMARK : Benchmark experiemental mode's scraping speed, does not download anything
 
-## Bulk File Download
+# Bulk File Download
 An example bulk file ("examples.txt") has been included.
 
 A bulk file is a text file where each line is either a url in one of the supported url formats or a new line. The contents of the example file is included below:
@@ -63,7 +63,7 @@ A bulk file is a text file where each line is either a url in one of the support
 > https://kemono.party/patreon/user/572297?o=50
 >
 
-## Supported URL formats:
+# Supported URL formats:
 
 Downloads all artist works:
 >https://kemono.party/service/user/xxxxxx
@@ -76,21 +76,21 @@ Downloads all artist works on that specific page:
 Downloads specific artist work
 >https://kemono.party/service/user/xxxxxx/post/xxx
 
-## Important Discord Information
+# Important Discord Information
 There are some discord posts which contain millions of posts, downloading Discord servers will take several days as well as needing a significant amount of memory.
 
-## Example Usage
-### Minimum switches:
+# Example Usage
+## Minimum switches:
 `python KMPDownloader.py -d "."`
 
 Downloads to the current directory. User is told to input a valid Kemono.party url.
 
-### Highly Customized Run:
+## Highly Customized Run:
 `python KMPDownloader.py --threadct 3 --track --unzip --unpacked --EXPERIMENTAL -z "429, 403, 502" -d "E:\User Files\gallery"`
 
 Use 3 threads, add downloaded archives to updater database, unzip files automatically, download files in unpacked file structure, download using fetch-all then download approach, retry on http codes 429, 403, 502, download to "E:\User Files\gallery".
 
-### Bulk download
+## Bulk download
 `python KMPDownloader.py –d "." –f "./example.txt"`
 
 Bulk download url from example.txt to current directory
