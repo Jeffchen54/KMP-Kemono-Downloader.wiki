@@ -69,7 +69,7 @@
 > > ![image](https://user-images.githubusercontent.com/78765964/216677515-c869d641-1342-4cdc-8a4f-2a559ae6d587.png)
 >
 > Venv and/or docker instructions will be included in the future
-## Patching
+## Patching:
 ### 1. Patoolib
 > Patching of Patoolib is required as it lacks the feature to ignore password protected files. Not implementing this patch means that the downloader will hang on zip files which are password protected.
 > First, run 'pip show patool' in the CMD. Keep track of patool's location:
