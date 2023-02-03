@@ -69,7 +69,7 @@
         
         --BENCHMARK : Benchmark experiemental mode's scraping speed, does not download anything
 
->* --httpcode is very helpful as Kemono uses a variety of http codes to rate limit its users. View Kemono's logs when files failed to download to check if a http code is being used to rate limit.
+>* --httpcode is very helpful as Kemono uses a variety of http codes to rate limit its users. View KMPDownlaoder's logs when files failed to download to check if a http code is being used to rate limit.
 >* --maxretries is the number of retries used to retry downloads for http codes described by --httpcode, if a code is caught which isn't registered, the download will automatically be registered as a failure and written to log.
 >* --EXPERIMENTAL mode downloads by fetching all urls first then downloading while the default downloading mode processes artist works one by one. Experimental mode is recommended for smaller download sizes as it has a helpful progress bar as opposed to the default mode. However, default mode may be faster (and more unstable) as there are up to 2x active number of threads at once compared to experimental mode.
 
