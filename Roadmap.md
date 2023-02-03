@@ -1,1 +1,13 @@
-<TODO>
+## Version 0.6.x
+* Huge reliability improvement
+* Updater database -> backup option, choose database to use, behavior to skip nonexistant directories.
+* Upgrading logging capabilities accessible through command line
+* Deployment options
+
+## Version 0.7.x
+* Duplicate file database 
+* Hash duplicate file check
+* Code rewrite to improve reliability
+
+## Unversioned features
+* Simple GUI
