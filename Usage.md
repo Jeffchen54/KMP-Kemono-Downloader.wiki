@@ -13,6 +13,13 @@
         
         -b --track : Track artists which can updated later, not supported for discord.
 
+> * How to set up [bulk file](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Usage/_edit#bulk-file-download) for -f switch
+> * Download file path is bugged, if -d is not the last switch, cannot end with '\'
+> * Files are downloaded in chunks at a time, higher chunk size speeds up downloads but uses more memory
+> * Thread count boosts download speed significantly at the risk of rate limiting
+> * -w switch may help with rate limiting
+> * -b database is updated if and only if the program terminates successfully. 
+
 ## EXCLUSION - Exclusion of specific downloads
 
         -x --excludefile "txt, zip, ..., png" : Exclude files with listed extensions, NO '.'s
@@ -27,6 +34,9 @@
         
         -n --minsize : Minimum file size in bytes
 
+> * There might be some links in post content which causes the program to halt, use --omitcontent if the program freezes
+> * --minsize is helpful for skipping the cropped header that some posts have.
+
 ## DOWNLOAD FILE STRUCTURE - How to organize downloads
 
         -s --partialunpack : If a artist post is text only, do not create a dedicated directory for it, partially unpacks files
@@ -37,9 +47,15 @@
         
         -v --unzip : Enables unzipping of files automatically, requires 7z and setup to be done correctly
 
+> * Default download structure is that each work will be placed in their own dedicated directory, even if there is nothing within the work.
+> * -e switch isn't recommended due to invalid file names
+> * For unzipping, read [3 and 4](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Getting-Started#3-7-zip)
+
 ## UTILITIES - Things that can be done besides downloading
 
         --UPDATE : Update all tracked artist works
+
+> * --UPDATE is an Experimental feature, needs more testing
 
 ## TROUBLESHOOTING - Solutions to possible issues
 
@@ -52,6 +68,10 @@
         --EXPERIMENTAL : Enable experimental mode
         
         --BENCHMARK : Benchmark experiemental mode's scraping speed, does not download anything
+
+>* --httpcode is very helpful as Kemono uses a variety of http codes to rate limit its users. View Kemono's logs when files failed to download to check if a http code is being used to rate limit.
+>* --maxretries is the number of retries used to retry downloads for http codes described by --httpcode, if a code is caught which isn't registered, the download will automatically be registered as a failure and written to log.
+>* --EXPERIMENTAL mode downloads by fetching all urls first then downloading while the default downloading mode processes artist works one by one. Experimental mode is recommended for smaller download sizes as it has a helpful progress bar as opposed to the default mode. However, default mode may be faster (and more unstable) as there are up to 2x active number of threads at once compared to experimental mode.
 
 # Bulk File Download
 An example bulk file ("examples.txt") has been included.
@@ -78,6 +98,9 @@ Downloads specific artist work
 
 # Important Discord Information
 There are some discord posts which contain millions of posts, downloading Discord servers will take several days as well as needing a significant amount of memory.
+
+# Logging
+<TODO>
 
 # Example Usage
 ## Minimum switches:
