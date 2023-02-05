@@ -3,7 +3,7 @@
 
         -f --bulkfile <textfile.txt> : Bulk download from text file containing links
         
-        -d --downloadpath <path> : REQUIRED - Set download path for single instance, must use '\' or '/'
+        -d --downloadpath <path> : REQUIRED if and only if updater switch is not used - Set download path for single instance, must use '\' or '/'
         
         -c --chunksz <#> : Adjust download chunk size in bytes (Default is 64M)
         
@@ -100,7 +100,60 @@ Downloads specific artist work
 There are some discord posts which contain millions of posts, downloading Discord servers will take several days as well as needing a significant amount of memory.
 
 # Logging
-<TODO>
+TODO
+
+# Updater
+KMPDownloader has the ability to track artists and update the tracked artists' archives.
+
+## Tracking and Viewing
+To track artists, you will need to use the -b or --track switch when downloading normally. For example:
+
+        python KMPDownloader.py –d "." –f -b "./example.txt"
+
+The tracked artist entry will be generated and placed in KMP.db within directory you are calling KMPDownloader from. Usually, this is the root directory of KMPDownloader. 
+
+>![image](https://user-images.githubusercontent.com/78765964/216835607-cdc16f8c-4d07-4885-82ed-62799f124005.png)
+
+In order to view and edit this database, download [DB Browser](https://sqlitebrowser.org/) or any equivalent database viewer. When you have download the browser, you will need to select an app to open KMP.db with:
+
+>![image](https://user-images.githubusercontent.com/78765964/216835749-3d23eb90-9bfd-4fcf-a1eb-a813ca05048a.png)
+
+Click "Choose an app on your PC". This will open up a file explorer which will point to your default download directory for programs. If you have not changed the download path mentioned during the DB browser installation, this directory will contain the DB browser files. Navigate to the "DB Browser for SQLite" folder and click on "DB Browser for SQLite.exe". Afterwards, click "always" in the "select an app" window so you won't have to repeat these steps.
+
+>![image](https://user-images.githubusercontent.com/78765964/216835844-eb080fde-9ed4-47ab-a4ca-44cac9cf0141.png)
+
+Afterwards, when you double click on KMP.db, this window should open:
+
+>![image](https://user-images.githubusercontent.com/78765964/216835954-40bb35ca-20af-43d2-876c-2668ccd28f7f.png)
+
+In order to browse data within KMP.db, you can click on the "Browse Data" tab on the top of the window:
+
+>![image](https://user-images.githubusercontent.com/78765964/216836071-95400cdc-3238-40a5-b87a-2e0d529d2a75.png)
+>
+>Column definitions:
+>
+>url: Artist url the downloaded work is associated with.
+>
+>type: Website downloaded from.
+>
+>latest: Newest work downloaded from the artist
+>
+>destination: Where the artist work is located.
+
+## Editing Data
+When editing data, the most important columns are "latest" and "destination". Modifications are made by clicking on the table entry you would like to change then editing the database cell content on the right of the window then clicking "apply" below the edit cell. Upon making modifications to latest or destination, click "Write Changes" on top of the window:
+
+>![image](https://user-images.githubusercontent.com/78765964/216836468-dd6141ca-ce17-4192-8cf9-0e0699529710.png)
+>
+>**NOTE: changes made to the database are IRREVERSIBLE once "Write Changes" has been clicked. Any invalid changes made can break the updater! Make sure to backup "KMP.db" before making any changes.** 
+
+## Updating
+**NOTE: Updating is currently in development! You may encounter undefined behavior. It is highly recommended to wait for future releases before updating!**
+When updating, use the --UPDATE switch instead of the -d or --downloadpath switch. Also and the -f or --bulkfile switch if it exists and --track or -b if it exists. You can use any other switches if you like to change download behavior. For example:
+
+`python KMPDownloader.py --threadct 3 --unzip --unpacked --EXPERIMENTAL -z "429, 403, 502" --UPDATE`
+
+When updating, all new artist works are downloaded to the "destination" field of the artist's url in KMP.db. The newest, most recent downloaded url is updated in KMP.db.
 
 # Example Usage
 ## Minimum switches:
