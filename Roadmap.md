@@ -3,6 +3,7 @@
 * Updater database -> backup option, choose database to use, behavior to skip nonexistant directories.
 * Upgrading logging capabilities accessible through command line
 * Deployment options
+* Improve file preload performance
 
 ## Version 0.7.x
 * Duplicate file database 
