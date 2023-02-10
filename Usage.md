@@ -1,4 +1,4 @@
-# Command line arguments:
+## Command line arguments:
 ### DOWNLOAD CONFIG - How files are downloaded
 
         -f --bulkfile <textfile.txt> : Bulk download from text file containing links
@@ -74,7 +74,7 @@
 >* --EXPERIMENTAL mode downloads by fetching all urls first then downloading while the default downloading mode processes artist works one by one. Experimental mode is recommended for smaller download sizes as it has a helpful progress bar as opposed to the default mode. However, default mode may be faster (and more unstable) as there are up to 2x active number of threads at once compared to experimental mode.
 
 <br><br><br><br>
-# Bulk File Download
+## Bulk File Download
 An example bulk file ("examples.txt") has been included.
 
 A bulk file is a text file where each line is either a url in one of the supported url formats or a new line. The contents of the example file is included below:
@@ -84,7 +84,7 @@ A bulk file is a text file where each line is either a url in one of the support
 > https://kemono.party/patreon/user/572297?o=50
 
 <br><br><br><br>
-# Supported URL formats:
+## Supported URL formats:
 
 Downloads all artist works:
 >https://kemono.party/service/user/xxxxxx
@@ -98,10 +98,10 @@ Downloads specific artist work
 >https://kemono.party/service/user/xxxxxx/post/xxx
 
 <br><br><br><br>
-# Logging
+## Logging
 TODO
 <br><br><br><br>
-# Updater
+## Updater
 KMPDownloader has the ability to track artists and update the tracked artists' archives.
 
 ### Tracking and Viewing
@@ -154,7 +154,7 @@ When updating, use the --UPDATE switch instead of the -d or --downloadpath switc
 
 When updating, all new artist works are downloaded to the "destination" field of the artist's url in KMP.db. The newest, most recent downloaded url is updated in KMP.db.
 <br><br><br><br>
-# Example Usage
+## Example Usage
 ### Minimum switches:
 `python KMPDownloader.py -d "."`
 
