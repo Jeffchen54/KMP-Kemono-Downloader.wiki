@@ -1,6 +1,6 @@
 ## Prerequisites:
 * Windows 10/11
-
+<br><br>
 ## Installations:
 ### 1. Python 3.10 or 3.11
 > Download Python from either the Microsoft store or from the official Python website. 
@@ -19,7 +19,7 @@
 >
 > >![image](https://user-images.githubusercontent.com/78765964/216672985-ce8dc03d-a7cf-4470-80b6-bdcde9206cc0.png)
 > >![image](https://user-images.githubusercontent.com/78765964/216673010-722ec7ea-af1b-4a5e-9056-bd946c74219e.png)
-
+<br><br>
 ### 2. KMPDownloader
 > There are 2 ways to download the current release of this repo
 > The first method is from the code window. Click the green button labeled "code" and download either the ZIP or clone the repository. Make sure that you are on the main branch.
@@ -31,6 +31,7 @@
 > >![image](https://user-images.githubusercontent.com/78765964/216674482-4d8cc58d-b949-4c93-8a69-3806375405f4.png)
 >
 > For both methods, extract the downloaded files if they are zip and store it in a location you want to run the code from.
+<br><br>
 ### 3. 7-Zip
 > 7-Zip is optional; however, it is required in order to use the automatic unzipping feature of archive files.
 > Install 7-Zip normally from https://www.7-zip.org/download.html, keep track of the directory 7-Zip files were installed to.
@@ -48,7 +49,7 @@
 >To test if the path was configured properly, open CMD and type 7z, usage on 7z should appear.
 >
 > > ![image](https://user-images.githubusercontent.com/78765964/216676350-37bfbefd-ce50-4faf-af56-27fcf432b4c2.png)
-
+<br><br>
 ### 4. Packages
 >Open CMD and type each of the lines below:
 > > pip install requests
@@ -69,6 +70,7 @@
 > > ![image](https://user-images.githubusercontent.com/78765964/216677515-c869d641-1342-4cdc-8a4f-2a559ae6d587.png)
 >
 > Venv and/or docker instructions will be included in the future
+<br><br>
 ## Patching:
 ### 1. Patoolib
 > Patching of Patoolib is required as it lacks the feature to ignore password protected files. Not implementing this patch means that the downloader will hang on zip files which are password protected.
