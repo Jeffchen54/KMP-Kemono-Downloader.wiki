@@ -4,11 +4,11 @@
 * Upgrading logging capabilities accessible through command line
 * Deployment options
 * Improve file preload performance
-
+<br><br>
 ## Version 0.7.x
 * Duplicate file database 
 * Hash duplicate file check
 * Code rewrite to improve reliability
-
+<br><br>
 ## Unversioned features
 * Simple GUI
