@@ -13,7 +13,7 @@
         
         -b --track : Track artists which can updated later, not supported for discord.
 
-> * How to set up [bulk file](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Usage/_edit#bulk-file-download) for -f switch
+> * How to set up [bulk file](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Usage#bulk-file-download) for -f switch
 > * Download file path is bugged, if -d is not the last switch, cannot end with '\\'
 > * Files are downloaded in chunks at a time, higher chunk size speeds up downloads but uses more memory
 > * Thread count boosts download speed significantly at the risk of rate limiting.
