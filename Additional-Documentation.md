@@ -8,7 +8,7 @@ Identical behavior from [Files](https://github.com/Jeffchen54/KMP-Kemono-Downloa
 Identical behavior from [Files](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Additional-Documentation/_edit#files-from-files) except file contents is checked.  
 <br><br>
 ### Files from "Files"
-**Not yet implemented**
+
 
 Duplicate file table is a table initialized before anything is downloaded. Items can be added later on if needed. 
 1) Given a download directory recursively look in top level folders within the directory. 
