@@ -5,7 +5,7 @@
 - Duplicate file algorithm now takes into account locally available files, this includes files with old dupe and new dupe naming scheme.
 - Duplicate file algorithm no longer overwrites local files
 - Temporarily removed resume download when stopped due to HTTP errors, download now completely restarts
-- Fixed issue where program hangs up on random post attachments due to not being supported for download
+- Fixed issue where program hangs up on certain post attachments due to not being supported for download
 - Database is now backed up when database related switches are used 
 - Database updated to contain 2 new entries "artist" and "config", old databases are automatically updated
     to this new format
