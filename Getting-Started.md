@@ -10,25 +10,27 @@
 > >![image](https://user-images.githubusercontent.com/78765964/216672481-24c882ad-771c-4689-892c-9b102abf97d5.png)
 >![image](https://user-images.githubusercontent.com/78765964/216672506-085f1e16-529a-41ff-bc7e-b5f1e6022c7f.png)
 >
-> > https://apps.microsoft.com/store/detail/python-310/9PJPW5LDXLZ5
->![image](https://user-images.githubusercontent.com/78765964/216672414-9a8a9a45-ed83-40d4-b2f7-efbc687ef3e0.png)
+> > https://apps.microsoft.com/store/detail/python-311/9NRWMJP3717K?hl=en-us&gl=us
+>![image](https://user-images.githubusercontent.com/78765964/217980229-c7c16212-614d-4b6d-b719-e8af4807df68.png)
+
 >
 > It is recommended to download from the official Python website over downloading from the Microsoft store.
 >
 > To check if Python was properly installed, you can run 'python' in CMD or equivalent terminal which will bring up a python shell if python was installed properly as seen below:
 >
-> >![image](https://user-images.githubusercontent.com/78765964/216672985-ce8dc03d-a7cf-4470-80b6-bdcde9206cc0.png)
-> >![image](https://user-images.githubusercontent.com/78765964/216673010-722ec7ea-af1b-4a5e-9056-bd946c74219e.png)
+> >![image](https://user-images.githubusercontent.com/78765964/217980302-fc14f22a-1bc5-44da-9656-46189da1860e.png)
+> >![image](https://user-images.githubusercontent.com/78765964/217980462-b758228f-8763-45ae-914c-1cd0e588fcc9.png)
+
 <br><br>
 ### 2. KMPDownloader
 > There are 2 ways to download the current release of this repo
 > The first method is from the code window. Click the green button labeled "code" and download either the ZIP or clone the repository. Make sure that you are on the main branch.
 > 
-> >![image](https://user-images.githubusercontent.com/78765964/216674181-f0466f8a-49c0-4ce2-8ed5-1d1b76779753.png)
+> >![image](https://user-images.githubusercontent.com/78765964/217980583-71efe279-0016-495b-b2e3-607a0c6d991c.png)
 >
 > The second method is to download the source code from the latest release:
 >
-> >![image](https://user-images.githubusercontent.com/78765964/216674482-4d8cc58d-b949-4c93-8a69-3806375405f4.png)
+> >![image](https://user-images.githubusercontent.com/78765964/217980785-812a5511-beeb-4733-8b5c-26acec3c7b41.png)
 >
 > For both methods, extract the downloaded files if they are zip and store it in a location you want to run the code from.
 <br><br>
@@ -36,19 +38,20 @@
 > 7-Zip is optional; however, it is required in order to use the automatic unzipping feature of archive files.
 > Install 7-Zip normally from https://www.7-zip.org/download.html, keep track of the directory 7-Zip files were installed to.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216675137-88169565-381b-4d30-9b92-422ec36f3639.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217981301-6303e645-3ab1-4edf-a3ae-4f472be9f715.png)
 >
 > Afterwards, add the directory to your path. This can be done by searching 'path' in the Window's search bar.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216675647-13f13167-ba7e-4617-9701-aea8b9e8464a.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217981622-896a7a6b-dfc4-44bb-ac88-7e6fe1ea2d34.png)
 >
 > From the popup, click environmental variables. A window should open, from there, double click the line with the variable "PATH". Another window should open, click "New" and paste the line of the 7-Zip directory. Continuously click "OK" to close the menus.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216676291-a091bf3b-f8a5-40ab-ad5e-773074294963.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217981748-d572cdb4-9b4c-48fa-8283-f90c46c3c59c.png)
 >
 >To test if the path was configured properly, open CMD and type 7z, usage on 7z should appear.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216676350-37bfbefd-ce50-4faf-af56-27fcf432b4c2.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217981846-4386157e-8a60-42f1-9347-88018f211ddf.png)
+
 <br><br>
 ### 4. Packages
 >Open CMD and type each of the lines below:
@@ -66,8 +69,7 @@
 >
 > Afterwards, you can test if all packages have been installed by running 'python KMPDownloader.py' on the command line within the directory KMPDownloader files exists in.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216677490-158f137b-9475-4306-823a-9b3fbb6b4726.png)
-> > ![image](https://user-images.githubusercontent.com/78765964/216677515-c869d641-1342-4cdc-8a4f-2a559ae6d587.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217982113-4937179c-b20a-4517-b5f3-9aafee2fd470.png)
 >
 > Venv and/or docker instructions will be included in the future
 <br><br>
@@ -76,15 +78,17 @@
 > Patching of Patoolib is required as it lacks the feature to ignore password protected files. Not implementing this patch means that the downloader will hang on zip files which are password protected.
 > First, run 'pip show patool' in the CMD. Keep track of patool's location:
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/216678341-06002836-f558-4a9f-b1da-32156b46a4c9.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/217982322-0bf07740-1756-43ef-8502-32da0f9f1c91.png)
 >
 > Afterwards, press the Windows key and 'r' at the same time, this will open the run window. Paste the location in the box and click "OK".
 >
-> >![image](https://user-images.githubusercontent.com/78765964/216679624-f11ec885-cf3b-4520-86b6-2430b075ae8a.png)
+> >![image](https://user-images.githubusercontent.com/78765964/217982419-0ea71d4d-5955-4c85-9105-2720a44223a6.png)
 >
 > Open the folder called 'patoolib'. Then open the folder called programs. From another file explorer window, go to the extracted KMPDownloader files and open the folder 'patch for patoolib'. Move all of files from 'patch for patoolib' into the 'programs' folder. A prompt should open saying that duplicate files exists, choose the option to replace the files in the destination.
 >
-> >  ![image](https://user-images.githubusercontent.com/78765964/216679318-b16e7d94-52b9-4a29-a8d9-10add0ffc792.png)
+> >  ![image](https://user-images.githubusercontent.com/78765964/217982619-a62600fe-7f45-4701-8a44-9d99f6be596a.png)
+>
+> In the image above, you will be dragging files from the top window into the bottom window.
 
 
 
