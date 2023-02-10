@@ -1,5 +1,5 @@
 # Command line arguments:
-## DOWNLOAD CONFIG - How files are downloaded
+### DOWNLOAD CONFIG - How files are downloaded
 
         -f --bulkfile <textfile.txt> : Bulk download from text file containing links
         
@@ -19,8 +19,8 @@
 > * Thread count boosts download speed significantly at the risk of rate limiting
 > * -w switch may help with rate limiting
 > * -b database is updated if and only if the program terminates successfully. 
-
-## EXCLUSION - Exclusion of specific downloads
+<br><br>
+### EXCLUSION - Exclusion of specific downloads
 
         -x --excludefile "txt, zip, ..., png" : Exclude files with listed extensions, NO '.'s
         
@@ -36,8 +36,8 @@
 
 > * There might be some links in post content which causes the program to halt, use --omitcontent if the program freezes
 > * --minsize is helpful for skipping the cropped header that some posts have.
-
-## DOWNLOAD FILE STRUCTURE - How to organize downloads
+<br><br>
+### DOWNLOAD FILE STRUCTURE - How to organize downloads
 
         -s --partialunpack : If a artist post is text only, do not create a dedicated directory for it, partially unpacks files
         
@@ -50,14 +50,14 @@
 > * Default download structure is that each work will be placed in their own dedicated directory, even if there is nothing within the work.
 > * -e switch isn't recommended due to invalid file names
 > * For unzipping, read [3 and 4](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Getting-Started#3-7-zip)
-
-## UTILITIES - Things that can be done besides downloading
+<br><br>
+### UTILITIES - Things that can be done besides downloading
 
         --UPDATE : Update all tracked artist works
 
 > * --UPDATE is an Experimental feature, needs more testing
-
-## TROUBLESHOOTING - Solutions to possible issues
+<br><br>
+### TROUBLESHOOTING - Solutions to possible issues
 
         -z --httpcode "500, 502,..." : HTTP codes to retry downloads on, default is 429 and 403
         
@@ -73,6 +73,7 @@
 >* --maxretries is the number of retries used to retry downloads for http codes described by --httpcode, if a code is caught which isn't registered, the download will automatically be registered as a failure and written to log.
 >* --EXPERIMENTAL mode downloads by fetching all urls first then downloading while the default downloading mode processes artist works one by one. Experimental mode is recommended for smaller download sizes as it has a helpful progress bar as opposed to the default mode. However, default mode may be faster (and more unstable) as there are up to 2x active number of threads at once compared to experimental mode.
 
+<br><br><br><br>
 # Bulk File Download
 An example bulk file ("examples.txt") has been included.
 
@@ -81,8 +82,8 @@ A bulk file is a text file where each line is either a url in one of the support
 > https://kemono.party/patreon/user/572297/post/64470250
 >
 > https://kemono.party/patreon/user/572297?o=50
->
 
+<br><br><br><br>
 # Supported URL formats:
 
 Downloads all artist works:
@@ -96,16 +97,14 @@ Downloads all artist works on that specific page:
 Downloads specific artist work
 >https://kemono.party/service/user/xxxxxx/post/xxx
 
-# Important Discord Information
-There are some discord posts which contain millions of posts, downloading Discord servers will take several days as well as needing a significant amount of memory.
-
+<br><br><br><br>
 # Logging
 TODO
-
+<br><br><br><br>
 # Updater
 KMPDownloader has the ability to track artists and update the tracked artists' archives.
 
-## Tracking and Viewing
+### Tracking and Viewing
 To track artists, you will need to use the -b or --track switch when downloading normally. For example:
 
         python KMPDownloader.py –d "." –f -b "./example.txt"
@@ -139,34 +138,34 @@ In order to browse data within KMP.db, you can click on the "Browse Data" tab on
 >latest: Newest work downloaded from the artist
 >
 >destination: Where the artist work is located.
-
-## Editing Data
+<br><br>
+### Editing Data
 When editing data, the most important columns are "latest" and "destination". Modifications are made by clicking on the table entry you would like to change then editing the database cell content on the right of the window then clicking "apply" below the edit cell. Upon making modifications to latest or destination, click "Write Changes" on top of the window:
 
 >![image](https://user-images.githubusercontent.com/78765964/216836468-dd6141ca-ce17-4192-8cf9-0e0699529710.png)
 >
 >**NOTE: changes made to the database are IRREVERSIBLE once "Write Changes" has been clicked. Any invalid changes made can break the updater! Make sure to backup "KMP.db" before making any changes.** 
-
-## Updating
+<br><br>
+### Updating
 **NOTE: Updating is currently in development! You may encounter undefined behavior. It is highly recommended to wait for future releases before updating!**
 When updating, use the --UPDATE switch instead of the -d or --downloadpath switch. Also and the -f or --bulkfile switch if it exists and --track or -b if it exists. You can use any other switches if you like to change download behavior. For example:
 
 `python KMPDownloader.py --threadct 3 --unzip --unpacked --EXPERIMENTAL -z "429, 403, 502" --UPDATE`
 
 When updating, all new artist works are downloaded to the "destination" field of the artist's url in KMP.db. The newest, most recent downloaded url is updated in KMP.db.
-
+<br><br><br><br>
 # Example Usage
-## Minimum switches:
+### Minimum switches:
 `python KMPDownloader.py -d "."`
 
 Downloads to the current directory. User is told to input a valid Kemono.party url.
-
-## Highly Customized Run:
+<br><br>
+### Highly Customized Run:
 `python KMPDownloader.py --threadct 3 --track --unzip --unpacked --EXPERIMENTAL -z "429, 403, 502" -d "E:\User Files\gallery"`
 
 Use 3 threads, add downloaded archives to updater database, unzip files automatically, download files in unpacked file structure, download using fetch-all then download approach, retry on http codes 429, 403, 502, download to "E:\User Files\gallery".
 
-## Bulk download
+### Bulk download
 `python KMPDownloader.py –d "." –f "./example.txt"`
 
 Bulk download url from example.txt to current directory
