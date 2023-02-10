@@ -12,10 +12,10 @@
 - Database is now updated at the end of program execution to lower locking issues 
 - Increased download thread ceiling to 5
 - HTTP code 502 added to HTTP retry list
-
+<br><br>
 ## Changelog 0.6.0.1
 - Hotfix for download issue
-
+<br><br>
 ## Changelog 0.6
 - Adjusted thread count to a more reasonable amount.
 - Default thread count now is 1 thread, default settings are meant to succeed most of the time.
@@ -26,10 +26,10 @@
 - Added secondary switches for each switch
 - Added various omittion switches (omitcomments, omitposttextcontent, minattachmentsize)
 - Removed some unused files.
-
+<br><br>
 ## Changelog 0.5.6
 - Support added for website redesign
-
+<br><br>
 ## Changelog 0.5.5
 - URL scraping for all services is now multithreaded, significantly decreases web scraping time*
 - Slightly improved url web scraping efficiency
@@ -46,12 +46,12 @@ if there is any download thread that was still active, program will hang up.
 - Fixed cases where failed downloads were not being registered even though failures were being written to log
     
 *Correction to all services from non discord services made. 0.5.5 is for all services, documentation was wrong.
-
+<br><br>
 ## Changelog 0.5.4:
 - Added experimental download mode
 - Fixed several edge cases in discord attachment downloads and improved error messaging
 - Fixed bug where password protected zips caused program to hang 
-
+<br><br>
 ## Changelog 0.5.3:
 - Pre existing download folder check
 - Better logging filename reflecting human readable UTC time
@@ -66,12 +66,12 @@ if there is any download thread that was still active, program will hang up.
 - maintain server fname switch
 - Organized switches and made logging prefix more useful
 - Fix edge case where \ is at the end of the download folder string
-
+<br><br>
 ## Changelog 0.5.2:
 - HTML 429 retry and config timeout
 - Improved error messages
 - Error logging    
- 
+ <br><br>
  ## Changelog 0.5.1:
 - Vastly improved code organization
 - Fixed possible bug where file download count not accurate if file was not downloaded entirely
@@ -84,8 +84,7 @@ if there is any download thread that was still active, program will hang up.
 - Removed shared resource leak between KMP instances
 - File extension exclusion
 - Contentless file switch
- 
-    
+ <br><br>
  ## Changelog 0.5
 - Significantly improved cases where multiple zip files unzip to the exact same destination, creates second directory instead of
 overwritting existing files
@@ -96,10 +95,10 @@ overwritting existing files
 - Adjust numbering algorithm to prevent overwriting, note that bad img links will not be downloaded, leaving gaps in the naming
 - Fixed bug where post comments not downloaded if downloading of images occurred
 - Limited discord functionality added, downloads every image, and all text. Hyperlinks are recorded as well
-    
+<br><br>
  ## Changelog 0.4.2
   - Added connectivity protocol where program will attempt to reconnect forever until a connection is made
-    
+<br><br>
  ## Changelog 0.4.1 
   - Images in Content section downloaded
   - Fixed extremely rare bug where human readable download file name is corrupted on server so hashed file name will be scraped instead
@@ -107,7 +106,7 @@ overwritting existing files
   - Patch cases where Fanbox works have polluted links which cause errors if download is attempted on them
   - Patch case where an artist work has multiple zip files containing the same directory
   - Fixed bug where file name was not being trimmed enough
-    
+<br><br>
  ## Changelog 0.4
   - Post comments are now downloadable
   - Reports program running time
@@ -120,33 +119,33 @@ overwritting existing files
   - Japanese and other unusual file names now show proper names instead of corrupted characters
   - Fixed issue where post content was generated when no text is present
   - Supports Linux style file paths containing './' and '../'
-  
+<br><br>
  ## Changelog 0.3.5
   - Some edits made to be compatible with Windows
   - Program configured to be runnable using command line arguments only
   - Now outputs total downloaded files
   - Slight boost to url scraping speed
-  
+<br><br>
  ## Changelog 0.3.4
   - Various bug fixes
   - Fix issue where multiple posts exists sharing the same name, causing infinite download loop
   - Improved dialouge
-  
+<br><br>
  ## Changelog 0.3.3
   - Added a more robust fix to file not being downloaded fully bug
   - Skip duplicate file based on file name and size
   - Removed time between download chunks due to pdf requests chunks being limited to <8KBs in some instances
-  
+<br><br>
  ## Changelog 0.3.2
 - Vastly improve graphical aspect and progress bar
 - Added many more command line switches
 - Fixed incomplete download issues
-  
+<br><br>
  ## Changelog 0.3.1
   - Fixed bug where certain downloads crashed threads when they do not have Contain-Length header
   - Returned chunked download to save memory and progress indicator
   - Add setting to automatically unzip files if they are not password protected
-  
+<br><br>
 ## Changelog 0.3:
 - Bulk download support of urls for all artist work, single page of artist work, or a single artist work
 - Multithreading optimization where all urls in bulk download file can be loaded up into a queue instead of having to wait for a url to finish downloading
@@ -159,10 +158,10 @@ overwritting existing files
 - Removed duplicate file check temporarily
 - Added command line switches -f and -d
 - Fixed bug where downloading large files would timeout before they were completed.
-
+<br><br>
 ## Changelog 0.2:
 - Multithreading support
-
+<br><br>
 ## Changelog 0.1:
 - Downloads image(s) from a post
 - Orders downloads in numerical order shown on post
