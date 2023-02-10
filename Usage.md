@@ -123,26 +123,32 @@ Click "Choose an app on your PC". This will open up a file explorer which will p
 
 Afterwards, when you double click on KMP.db, this window should open:
 
->![image](https://user-images.githubusercontent.com/78765964/216835954-40bb35ca-20af-43d2-876c-2668ccd28f7f.png)
+>![image](https://user-images.githubusercontent.com/78765964/217978569-6cff844d-32c9-4188-ab64-e50741451c88.png)
+
 
 In order to browse data within KMP.db, you can click on the "Browse Data" tab on the top of the window:
 
->![image](https://user-images.githubusercontent.com/78765964/216836071-95400cdc-3238-40a5-b87a-2e0d529d2a75.png)
+>![image](https://user-images.githubusercontent.com/78765964/217978752-bf2103c3-1681-485e-97f0-ca9fffcf1d3e.png)
 >
 >Column definitions:
 >
 >url: Artist url the downloaded work is associated with.
 >
+>artist: Artist name on Kemono.
+>
 >type: Website downloaded from.
 >
->latest: Newest work downloaded from the artist
+>latest: Newest work downloaded from the artist.
 >
 >destination: Where the artist work is located.
+>
+>config: Download configuration used to download the artist work.
+
 <br><br>
 ### Editing Data
 When editing data, the most important columns are "latest" and "destination". Modifications are made by clicking on the table entry you would like to change then editing the database cell content on the right of the window then clicking "apply" below the edit cell. Upon making modifications to latest or destination, click "Write Changes" on top of the window:
 
->![image](https://user-images.githubusercontent.com/78765964/216836468-dd6141ca-ce17-4192-8cf9-0e0699529710.png)
+>![image](https://user-images.githubusercontent.com/78765964/217978936-8792485a-65d4-4848-95d2-4c415ccdce1b.png)
 >
 >**NOTE: changes made to the database are IRREVERSIBLE once "Write Changes" has been clicked. Any invalid changes made can break the updater! Make sure to backup "KMP.db" before making any changes.** 
 <br><br>
