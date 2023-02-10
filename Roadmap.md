@@ -12,3 +12,4 @@
 <br><br>
 ## Unversioned features
 * Simple GUI
+* Fallback to API switch
