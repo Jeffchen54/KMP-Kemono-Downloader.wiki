@@ -1,1 +1,1 @@
-KMPDownloader 0.6
+KMPDownloader 0.6.1
