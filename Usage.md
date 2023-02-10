@@ -130,19 +130,19 @@ In order to browse data within KMP.db, you can click on the "Browse Data" tab on
 
 >![image](https://user-images.githubusercontent.com/78765964/217978752-bf2103c3-1681-485e-97f0-ca9fffcf1d3e.png)
 >
->Column definitions:
+>**Column definitions**:
 >
->url: Artist url the downloaded work is associated with.
+>**url**: Artist url the downloaded work is associated with.
 >
->artist: Artist name on Kemono.
+>**artist**: Artist name on Kemono.
 >
->type: Website downloaded from.
+>**type**: Website downloaded from.
 >
->latest: Newest work downloaded from the artist.
+>**latest**: Newest work downloaded from the artist.
 >
->destination: Where the artist work is located.
+>**destination**: Where the artist work is located.
 >
->config: Download configuration used to download the artist work.
+>**config**: Download configuration used to download the artist work.
 
 <br><br>
 ### Editing Data
