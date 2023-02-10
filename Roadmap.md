@@ -3,7 +3,7 @@
 * Updater database -> backup option, choose database to use, behavior to skip nonexistant directories.
 * Upgrading logging capabilities accessible through command line
 * Deployment options
-* Improve file preload performance
+* Improve file preload performance (current speed is ~9.2k files a second)
 <br><br>
 ## Version 0.7.x
 * Duplicate file database 
