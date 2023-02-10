@@ -7,7 +7,7 @@
         
         -c --chunksz <#> : Adjust download chunk size in bytes (Default is 64M)
         
-        -t --threadct <#> : Change download thread count (default is 1, max is 3)
+        -t --threadct <#> : Change download thread count (default is 1, max is 5)
         
         -w --wait <#> : Delay between downloads in seconds (default is 0.25s)
         
@@ -16,7 +16,7 @@
 > * How to set up [bulk file](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Usage/_edit#bulk-file-download) for -f switch
 > * Download file path is bugged, if -d is not the last switch, cannot end with '\\'
 > * Files are downloaded in chunks at a time, higher chunk size speeds up downloads but uses more memory
-> * Thread count boosts download speed significantly at the risk of rate limiting
+> * Thread count boosts download speed significantly at the risk of rate limiting.
 > * -w switch may help with rate limiting
 > * -b database is updated if and only if the program terminates successfully. 
 <br><br>
@@ -153,7 +153,6 @@ When editing data, the most important columns are "latest" and "destination". Mo
 >**NOTE: changes made to the database are IRREVERSIBLE once "Write Changes" has been clicked. Any invalid changes made can break the updater! Make sure to backup "KMP.db" before making any changes.** 
 <br><br>
 ### Updating
-**NOTE: Updating is currently in development! You may encounter undefined behavior. It is highly recommended to wait for future releases before updating!**
 When updating, use the --UPDATE switch instead of the -d or --downloadpath switch. Also and the -f or --bulkfile switch if it exists and --track or -b if it exists. You can use any other switches if you like to change download behavior. For example:
 
 `python KMPDownloader.py --threadct 3 --unzip --unpacked --EXPERIMENTAL -z "429, 403, 502" --UPDATE`
