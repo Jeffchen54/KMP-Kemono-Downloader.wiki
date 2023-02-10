@@ -86,7 +86,7 @@
 >
 > Open the folder called 'patoolib'. Then open the folder called programs. From another file explorer window, go to the extracted KMPDownloader files and open the folder 'patch for patoolib'. Move all of files from 'patch for patoolib' into the 'programs' folder. A prompt should open saying that duplicate files exists, choose the option to replace the files in the destination.
 >
-> >  ![image](https://user-images.githubusercontent.com/78765964/217982619-a62600fe-7f45-4701-8a44-9d99f6be596a.png)
+> >  
 >
 > In the image above, you will be dragging files from the top window into the bottom window.
 
