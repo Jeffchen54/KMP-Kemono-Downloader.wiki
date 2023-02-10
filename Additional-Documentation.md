@@ -3,10 +3,10 @@
 
 ### Post Content from "Content"
 Identical behavior from [Files](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Additional-Documentation/_edit#files-from-files) except file contents is checked.
-
+<br><br>
 ### Post Comments from "Comments"
-Identical behavior from [Files](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Additional-Documentation/_edit#files-from-files) except file contents is checked.
-
+Identical behavior from [Files](https://github.com/Jeffchen54/KMP-Kemono-Downloader/wiki/Additional-Documentation/_edit#files-from-files) except file contents is checked.  
+<br><br>
 ### Files from "Files"
 **Not yet implemented**
 
