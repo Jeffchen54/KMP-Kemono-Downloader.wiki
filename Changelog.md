@@ -1,6 +1,6 @@
 ## Changelog 0.6.1.2
 - Compatibility update for changes made to how Kemono party stores urls.
-
+<br><br>
 ## Changelog 0.6.1.1
 - Improved file preload performance significantly
 - Changed hashing algorithm which reduces collisions in file scanning use case significantly
