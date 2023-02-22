@@ -5,5 +5,5 @@
 >To be fixed in 0.6.x
 3. Preloading deletes files with unsupported unicode format. 
 >To be fixed in 0.6.x
-4. Preloading a large number of directories (usually associated with -updating) consumes an immense amount of ram
->To be fixed in 0.6.2
+4. --track switch causes program to crash at the end of the program.
+> To be fix in in 0.6.2
