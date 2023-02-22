@@ -69,9 +69,9 @@
 > >
 > > pip install mmh3
 >
-> Afterwards, you can test if all packages have been installed by running 'python KMPDownloader.py' on the command line within the directory KMPDownloader files exists in.
+> Afterwards, you can test if all packages have been installed by running 'python KMPDownloader.py' on the command line within the directory KMPDownloader files exists in. You can open CMD within the directory by entering "cmd" within the search bar.
 >
-> > ![image](https://user-images.githubusercontent.com/78765964/217982113-4937179c-b20a-4517-b5f3-9aafee2fd470.png)
+> > ![image](https://user-images.githubusercontent.com/78765964/220755791-0f0140e2-9099-4b94-a975-7a7a10e2c830.png)
 >
 > Venv and/or docker instructions will be included in the future
 <br><br>
