@@ -66,6 +66,8 @@
 > > pip install patool
 > >
 > > pip install alive-progress
+> >
+> > pip install mmh3
 >
 > Afterwards, you can test if all packages have been installed by running 'python KMPDownloader.py' on the command line within the directory KMPDownloader files exists in.
 >
