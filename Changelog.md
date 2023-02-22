@@ -1,3 +1,16 @@
+## Changelog 0.6.1.2
+- Compatibility update for changes made to how Kemono party stores urls.
+
+## Changelog 0.6.1.1
+- Improved file preload performance significantly
+- Changed hashing algorithm which reduces collisions in file scanning use case significantly
+- Added reupdate feature, this will redownload everything from the update db
+- Added switch to use different db name
+- Added switch to change download format types
+- Updater ignores update entries with a nonexistant path
+- Slightly decreased memory usage for file preload (~9% decrease)
+- Now only scans text files created by the program.
+<br><br>
 ## Changelog 0.6.1
 - HTTP retries no longer infinite by default
 - Post content with embedded containerlized elements like embedded GDrive files links are saved to file
