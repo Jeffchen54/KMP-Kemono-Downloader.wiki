@@ -24,7 +24,7 @@
 <br><br>
 ### 2. KMPDownloader
 > There are 2 ways to download the current release of this repo
-> The first method is from the code window. Click the green button labeled "code" and download either the ZIP or clone the repository. Make sure that you are on the main branch.
+> The first method is from the code window. Click the green button labeled "code" and download either the ZIP or clone the repository. Make sure that you are on the branch which correlates to the latest release or main if there is no such branch.
 > 
 > >![image](https://user-images.githubusercontent.com/78765964/217980583-71efe279-0016-495b-b2e3-607a0c6d991c.png)
 >
