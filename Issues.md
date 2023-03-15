@@ -5,5 +5,3 @@
 >To be fixed in 0.6.x
 3. Preloading deletes files with unsupported unicode format. 
 >To be fixed in 0.6.x
-4. --track switch causes program to crash at the end of the program.
-> To be fix in in 0.6.2
