@@ -1,3 +1,6 @@
+## Changelog 0.6.1.3
+- Fix to --track switch broken in v0.6.1
+<br><br>
 ## Changelog 0.6.1.2
 - Compatibility update for changes made to how Kemono party stores urls.
 <br><br>
