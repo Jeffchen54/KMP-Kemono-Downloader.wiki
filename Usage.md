@@ -1,3 +1,4 @@
+**NOTE: You must be in venv if you installed using install_requirements.bat! You can enter venv by entering "venv/Scripts/Activate" including the quotations in the CMD while in the project directory. You are in venv if and only if the CMD prompt displays (venv).**
 ## Command line arguments:
 ### DOWNLOAD CONFIG - How files are downloaded
 
