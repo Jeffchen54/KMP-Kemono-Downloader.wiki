@@ -54,28 +54,22 @@
 
 <br><br>
 ### 4. Packages
+There are 2 ways to install packages.
+<br>
+#### Recommended (VENV)
+> Run install_requirements.bat. Note that you will have to be in venv before running the project. You can enter venv by entering "venv/Scripts/Activate" while in the project directory with the. Enter the command including the quotations. 
+
+#### Unrecommended old approach
 >Open CMD and type each of the lines below:
-> > pip install requests
-> >
-> > pip install bs4
-> >
-> > pip install cfscrape
-> >
-> > pip install tqdm
-> >
-> > pip install patool
-> >
-> > pip install alive-progress
-> >
-> > pip install mmh3
+> > pip install -r requirements.txt
 >
 > Afterwards, you can test if all packages have been installed by running 'python KMPDownloader.py' on the command line within the directory KMPDownloader files exists in. You can open CMD within the directory by entering "cmd" within the search bar.
 >
 > > ![image](https://user-images.githubusercontent.com/78765964/220755791-0f0140e2-9099-4b94-a975-7a7a10e2c830.png)
 >
-> Venv and/or docker instructions will be included in the future
 <br><br>
 ## Patching:
+NOTE: You may skip this step if you installed using the recommended approach above.
 ### 1. Patoolib
 > Patching of Patoolib is required as it lacks the feature to ignore password protected files. Not implementing this patch means that the downloader will hang on zip files which are password protected.
 > First, run 'pip show patool' in the CMD. Keep track of patool's location:
