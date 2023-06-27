@@ -1,3 +1,6 @@
+## Changelog 0.6.1.4
+- Added fix for #16, simplified installation instructions.
+<br><br>
 ## Changelog 0.6.1.3
 - Fix to --track switch broken in v0.6.1
 <br><br>
