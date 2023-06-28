@@ -57,7 +57,7 @@
 There are 2 ways to install packages.
 <br>
 #### Recommended (VENV)
-> Run install_requirements.bat. Note that you will have to be in venv before running the project. You can enter venv by entering "venv/Scripts/Activate" while in the project directory with the. Enter the command including the quotations. 
+> Run install_requirements.bat. Note that you will have to be in venv before running the project. You can enter venv by entering "venv/Scripts/Activate" while in the project directory. Enter the command including the quotations. 
 
 #### Unrecommended old approach
 >Open CMD and type each of the lines below:
