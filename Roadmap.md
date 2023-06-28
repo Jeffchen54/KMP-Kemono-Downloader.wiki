@@ -2,10 +2,8 @@
 * Huge reliability improvement
 * Upgrading logging capabilities accessible through command line
 * Deployment options
-* Improve file preload performance (current speed is ~9.2k files a 
-second)
 * Option to disable file preload
-* Option to prepend artist work date instead.
+* Option to append artist work date.
 * Unresponsive thread handler
 * API fallback
 <br><br>
