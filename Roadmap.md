@@ -1,21 +1,16 @@
 ## Version 0.6.x - Functional Update
 * Huge reliability improvement
-* Upgrading logging capabilities accessible through command line
-* Deployment options
-* Option to disable file preload
-* Option to append artist work date.
 * Unresponsive thread handler
 * API fallback
 <br><br>
 ## Version 0.7.x - Stability update
-* Hash duplicate file check
 * Code rewrite to improve reliability and prepare for GUI
 <br><br>
 ## Version 0.8.x - GUI
-* Functional Bootstrap JS GUI and Flask API backend
+* Functional Bootstrap React JS GUI and Flask API backend
 <br><br>
 ## Version 0.9.x - Beta
 * Maintenance updates involving stability
 <br><br>
 ## Version 1.0.0 - Final Release
-* End of project updates. You may still contact me for any project inquries. 
+* End of major project updates. You may still contact me for any project inquries. 
