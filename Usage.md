@@ -175,3 +175,22 @@ Use 3 threads, add downloaded archives to updater database, unzip files automati
 `python KMPDownloader.py –d "." –f "./example.txt"`
 
 Bulk download url from example.txt to current directory
+<br><br>
+## --RENAME switch
+Rename switch has several purposes, it will rename files according to the switches used (it cannot be used to switch between unpacked and packed file modes) AND remove duplicate file. Here is an example of the switch in use:
+> ![image](https://github.com/Jeffchen54/KMP-Kemono-Downloader/assets/78765964/2202d078-2c51-4291-9c82-628adcd9246a)
+> We start with this directory, notice that there is quite a large number of duplicate files denoted by (0) towards the end of the file name. The files also has the id and date of the work. However, what if I wanted to keep the file naming scheme but remove the dupes? I will use the same switches I used when downloading the original directory but include the --RENAME switch.
+![image](https://github.com/Jeffchen54/KMP-Kemono-Downloader/assets/78765964/f9f6f0eb-96ef-473f-af43-a317d7d7a430)
+> Now we have a directory with the naming scheme we want but free of any duplicates.
+<br><br>
+> Now, what happens if I want to change the naming scheme? In this case, I want to remove only the date. This is accomplished by using the --date switch in tandem with the --RENAME switch.
+![image](https://github.com/Jeffchen54/KMP-Kemono-Downloader/assets/78765964/5569c250-8d37-43aa-8450-1d76de89279f)
+> As you can see, the files only have ids now and no longer has the date.
+<br><br>
+### Limitations and notes
+This switch is compatible with only the --id, --date, and --REUPDATE switches for customization. 
+* --REUPDATE is useful for mass renaming files but will be need the -x "zip, rar, 7z" switch as the program cannot detect if a folder belongs to a zip file.
+* Extracted zip files cannot be renamed, moved, or deleted with the --RENAME switch. It will also be re downloaded if zip file itself (not the extracted files) does not exist.
+* When using packed file mode (the mode that puts each work in its own folder) and a switch that changes naming scheme, folders will be generated first that fit the naming scheme. Each file will be moved from the folders with the old scheme to the folder with the new scheme. Afterwards, if the old folder is empty (check above bullet), the old folder will be deleted. 
+* If --RENAME switch is not used, if the program founds a duplicate file on the system, it will skip the download. It will never rename or delete files if the switch is not used.
+* Some files cannot be renamed because a newer import may change a work name for a work that was already downloaded. The program does not use hashes but relies solely on file names and file sizes to determine if a file is a duplicate or not.
